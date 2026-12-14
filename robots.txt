@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gstransportandlogistics.com.au/sitemap.xml
